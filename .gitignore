@@ -1,0 +1,20 @@
+# Secrets — never commit
+.env
+.env.local
+*.env
+
+# Old backups (contain copies of .env)
+.backup_*/
+.backup*/
+
+# Runtime state & logs
+state.json
+logs/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
